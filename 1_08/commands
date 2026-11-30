@@ -1,0 +1,7 @@
+# build image 
+
+docker build -t web-server . 
+
+# run container 
+
+docker run -it web-server
