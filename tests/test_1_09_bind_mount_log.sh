@@ -17,7 +17,7 @@
 #    the app appends rather than truncates, so we don't require the file to
 #    start out empty, only that new timestamp lines get appended to
 #    whatever was already there.
-set -uo pipefail
+set -uox pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TARGET_DIR="$REPO_ROOT/1_09"
