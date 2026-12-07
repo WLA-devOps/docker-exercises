@@ -1,0 +1,3 @@
+docker build -t helloback . 
+
+docker run -p localhost:8080:8080 hello-back
