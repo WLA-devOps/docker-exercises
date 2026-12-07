@@ -1,0 +1,5 @@
+docker build -t hellofront . 
+
+docker run -p localhost:5001:5001 hellofront 
+
+
