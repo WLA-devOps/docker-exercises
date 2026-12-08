@@ -1,7 +1,7 @@
-docker build -t frontend:v5 -f Dockerfile.frontend .. 
+docker build -t frontend:vf -f Dockerfile.frontend .. 
 
-docker build -t backend:v5 -f Dockerfile.backend .. 
+docker build -t backend:vf -f Dockerfile.backend .. 
 
 
-docker run -p localhost:5001:5001 frontend:v5
-docker run -p localhost:8080:8080 backend:v5
+docker run -p localhost:5001:5001 frontend:vf
+docker run -p localhost:8080:8080 backend:vf

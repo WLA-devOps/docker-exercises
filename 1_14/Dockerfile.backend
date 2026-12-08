@@ -7,7 +7,7 @@ WORKDIR /usr/src/app
 COPY 1_13 .
 
 RUN go test ./... 
-ENV REQUEST_ORIGIN=localhost:5001
+ENV REQUEST_ORIGIN=http://localhost:5001
 RUN go build 
 
 CMD ["./server"] 
